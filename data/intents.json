@@ -1,0 +1,155 @@
+{
+  "intents": [
+    {
+      "tag": "tourist_places",
+      "patterns": [
+        "Show me tourist places in {city}",
+        "Places to visit in {city}",
+        "What to see in {city}",
+        "Sightseeing in {city}",
+        "Famous attractions in {city}",
+        "Tourist spots in {city}",
+        "Things to do in {city}"
+      ],
+      "responses": [
+        "Here are some popular attractions in {city}:",
+        "Top places to visit in {city}:",
+        "You should check out these spots in {city}:"
+      ]
+    },
+    {
+      "tag": "restaurants",
+      "patterns": [
+        "Restaurants in {city}",
+        "Where to eat in {city}",
+        "Good food in {city}",
+        "Local cuisine in {city}",
+        "Dining options in {city}",
+        "Best eateries in {city}"
+      ],
+      "responses": [
+        "Here are some great restaurants in {city}:",
+        "Top places to eat in {city}:",
+        "Check out these dining options in {city}:"
+      ]
+    },
+    {
+      "tag": "hotels",
+      "patterns": [
+        "Hotels in {city}",
+        "Accommodation in {city}",
+        "Where to stay in {city}",
+        "Rooms in {city}",
+        "Lodging options in {city}",
+        "Best hotels in {city}"
+      ],
+      "responses": [
+        "Here are some recommended hotels in {city}:",
+        "Top places to stay in {city}:",
+        "Check out these accommodations in {city}:"
+      ]
+    },
+    {
+      "tag": "directions",
+      "patterns": [
+        "How to reach {destination} from {origin}",
+        "Directions from {origin} to {destination}",
+        "Route from {origin} to {destination}",
+        "How do I go from {origin} to {destination}",
+        "Travel directions to {destination}"
+      ],
+      "responses": [
+        "Here are directions from {origin} to {destination}:",
+        "The route from {origin} to {destination} is as follows:"
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "Weather in {city}",
+        "Forecast in {city}",
+        "Temperature today in {city}",
+        "How's the weather in {city}",
+        "Weather report for {city}"
+      ],
+      "responses": [
+        "Here's the weather in {city}:",
+        "Current temperature and forecast for {city}:"
+      ]
+    },
+    {
+      "tag": "events",
+      "patterns": [
+        "Events in {city}",
+        "Festivals in {city}",
+        "Concerts in {city}",
+        "What's happening in {city}",
+        "Local events in {city}"
+      ],
+      "responses": [
+        "Here are some events in {city}:",
+        "Check out these local events happening in {city}:"
+      ]
+    },
+    {
+      "tag": "greetings",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Howdy"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! Looking for tourist information?",
+        "Hey! I can guide you to the best places in India."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Catch you later",
+        "Farewell"
+      ],
+      "responses": [
+        "Goodbye! Have a great trip!",
+        "See you soon! Enjoy exploring {city}.",
+        "Farewell! Safe travels!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Much appreciated",
+        "Thanks a lot",
+        "Thank you very much"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime! Enjoy your trip!"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "I don't know",
+        "I am not sure",
+        "Can you repeat",
+        "What do you mean",
+        "Explain"
+      ],
+      "responses": [
+        "Sorry, I couldn't understand that. Can you ask about tourist places, hotels, restaurants, events, weather, or directions?",
+        "I couldn't get that. Try asking about a city or tourist attraction."
+      ]
+    }
+  ]
+}

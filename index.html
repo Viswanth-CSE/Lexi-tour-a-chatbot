@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tourism AI Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-theme">
+  <div class="app-container">
+    <!-- Header / Hero Section -->
+    <header class="hero">
+      <img src="logo.png" alt="Tourism Logo" class="logo" />
+      <div class="overlay">
+        <h1>Explore the World</h1>
+        <p>Your AI-powered tourism guide for unforgettable experiences</p>
+        <!-- Language Selector -->
+        <div class="language-select">
+          🌐 
+          <label for="languageSelect" class="visually-hidden">Select Language</label>
+          <select id="languageSelect" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="hi">हिंदी</option>
+            <option value="ta">தமிழ்</option>
+            <option value="fr">Français</option>
+            <option value="es">Español</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <!-- Chat Section -->
+    <main class="chat-container">
+      <!-- Chat Messages -->
+      <div id="chat-messages" class="chat-box" role="log" aria-live="polite">
+        <div class="bot-message">
+          👋 Hello! I'm your tourism assistant.<br> 
+          Ask me about <b>tourist places, restaurants, hotels, weather, events, or directions</b>.
+        </div>
+      </div>
+
+      <!-- Chat Input -->
+      <div class="chat-input-area">
+        <input type="text" id="userInput" placeholder="Type your message here..." aria-label="Chat input" autocomplete="off" />
+        <button id="sendBtn" aria-label="Send message">Send</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
